@@ -1,0 +1,30 @@
+# XFedCrop — Explainable Federated Crop Disease Diagnosis
+
+> XFedCrop is an open-source, privacy-preserving agricultural artificial intelligence platform that provides real-time crop disease diagnosis and Grad-CAM visual explainability using federated deep learning (ResNet-50 and Flower framework) across 38 plant disease classes.
+
+## System Overview
+- **Production Domain**: https://xfedcrop.ai
+- **Repository**: https://github.com/charan-kumar-g30/Explainable-Federated-Crop-Disease-Diagnosis
+- **License**: MIT
+- **Contact**: contact@xfedcrop.ai
+- **Primary Crops**: Tomato, Potato, Apple, Corn, Grape, Pepper, Blueberry, Strawberry, Peach, Cherry, Squash, Raspberry, Soybean, Orange.
+- **Backbone Architecture**: ResNet-50 fine-tuned with Federated Averaging (FedAvg).
+- **Federated Framework**: Flower (flwr) 1.5+.
+- **Explainability Engine**: Gradient-weighted Class Activation Mapping (Grad-CAM) at target convolutional layer `layer4`.
+
+## Core Navigation & Endpoints
+- [Home Page](https://xfedcrop.ai/): Project overview, trust principles, live workflow breakdown, and quick upload launcher.
+- [Disease Prediction](https://xfedcrop.ai/prediction): Leaf image upload interface, confidence score evaluation, top-5 probability distributions, and instant treatment remedies.
+- [Grad-CAM Explainability](https://xfedcrop.ai/explainability): Visual activation heatmaps, hotspot concentration ratio, center-focus score, and attention style analysis.
+- [Federated Learning Insights](https://xfedcrop.ai/federated): Decentralized node telemetry, global accuracy convergence curves, and communication round stats.
+- [Dataset & Model Specifications](https://xfedcrop.ai/dataset): PlantVillage benchmark dataset breakdown (54,305 leaf photos, 38 classes, 14 crops), training hyperparameters, and FedAvg configurations.
+- [Admin & Experimentation Panel](https://xfedcrop.ai/admin): Precision, recall, F1-score evaluation metrics, experiment notes, and historical prediction audits.
+
+## API Endpoints (Local & Production Backend)
+- `POST /predict`: Upload image multipart form (`file`) → returns predicted label, class index, confidence, top 5 predictions.
+- `POST /explain/gradcam`: Upload image multipart form (`file`) → returns Grad-CAM overlay heatmap PNG/JPEG image.
+- `POST /explain/summary`: Upload image multipart form (`file`) → returns JSON metrics (`hotspot_ratio`, `center_focus_ratio`, `hotspot_region`, `explanation`).
+- `GET /health`: Health status of prediction service.
+
+## Extended Documentation
+- [Full LLM Specification](https://xfedcrop.ai/llms-full.txt): Comprehensive class directory, architecture details, and sample API payloads.

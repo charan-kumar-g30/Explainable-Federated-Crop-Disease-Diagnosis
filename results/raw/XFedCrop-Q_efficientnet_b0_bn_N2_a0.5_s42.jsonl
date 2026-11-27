@@ -1,0 +1,1 @@
+{"round": 1, "method": "XFedCrop-Q", "model": "efficientnet_b0", "norm": "bn", "N": 2, "alpha": 0.5, "seed": 42, "accuracy": 0.0, "macro_f1": 0.0, "loc_acc": 0.0, "iou": 0.0, "ecs": 0.0, "time_sec": 10.473219633102417, "mean_phi": 3.744291248164444e-07}

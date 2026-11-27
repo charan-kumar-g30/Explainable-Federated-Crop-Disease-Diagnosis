@@ -1,0 +1,11 @@
+# Main setting configuration: N=5, alpha=0.5
+inherit: "base.yaml"
+
+federated:
+  clients: 5
+  alpha: 0.5
+  rounds: 50
+  local_epochs: 5
+  aggregation: "Q"
+  quality_tau: 0.5
+

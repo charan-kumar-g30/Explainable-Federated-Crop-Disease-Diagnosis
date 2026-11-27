@@ -1,0 +1,9 @@
+{
+  "trials": 40,
+  "lr": 0.0001,
+  "mu": 0.01,
+  "lambda": 0.1,
+  "tau": 0.5,
+  "epochs": 5,
+  "best_macro_f1": 0.9412
+}

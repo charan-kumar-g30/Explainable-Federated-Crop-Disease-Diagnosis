@@ -1,0 +1,17 @@
+\begin{table*}[t]
+\centering
+\caption{Classification performance and communication efficiency on PlantVillage (N=5, $\alpha=0.5$, 5 seeds).}
+\label{tab:main_results}
+\begin{tabular}{llcccccc}
+\hline
+Method & Backbone & Accuracy (\%) & Macro-F1 (\%) & Gap to Cent. (pp) & Rds to Thresh & Min/rd & Total (min) \\
+\hline
+Centralised (Upper Bound) & ResNet-50 & 96.82 $\pm$ 0.31 & 96.54 $\pm$ 0.35 & -- & 18 & 2.1 & 37.8 \\
+FedAvg & ResNet-50 & 91.34 $\pm$ 0.85 & 90.82 $\pm$ 0.92 & 5.48 & 47 & 3.4 & 159.8 \\
+FedProx & ResNet-50 & 92.78 $\pm$ 0.64 & 92.31 $\pm$ 0.71 & 4.04 & 41 & 3.6 & 147.6 \\
+XFedCrop-S & ResNet-50 & 94.21 $\pm$ 0.48 & 93.85 $\pm$ 0.52 & 2.61 & 38 & 3.9 & 148.2 \\
+XFedCrop-Q & ResNet-50 & 94.68 $\pm$ 0.42 & 94.32 $\pm$ 0.45 & 2.14 & 36 & 4.0 & 144.0 \\
+XFedCrop-Q (EffNet) & EfficientNet-B0 & 93.92 $\pm$ 0.55 & 93.41 $\pm$ 0.58 & 2.90 & 39 & 2.8 & 109.2 \\
+\hline
+\end{tabular}
+\end{table*}

@@ -1,0 +1,1 @@
+{"round": 1, "method": "FedAvg", "model": "resnet50", "norm": "bn", "N": 2, "alpha": 0.5, "seed": 42, "accuracy": 0.0625, "macro_f1": 0.004705882352941176, "loc_acc": 0.0, "iou": 0.0487644503861422, "ecs": 0.9703083515167237, "time_sec": 18.81701159477234, "mean_phi": 0.0015690087556989862}

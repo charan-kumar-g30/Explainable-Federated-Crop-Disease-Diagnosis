@@ -10,12 +10,15 @@ import {
   useSidebar,
 } from "@/components/ui/sidebar";
 import { NavLink } from "@/components/NavLink";
-import { Upload, Eye, Home } from "lucide-react";
+import { Upload, Eye, Home, Radio, BookOpen, ClipboardList } from "lucide-react";
 
 const items = [
-  { title: "Landing Page", url: "/", icon: Home },
-  { title: "Prediction", url: "/dashboard/prediction", icon: Upload },
-  { title: "Explainability", url: "/dashboard/explainability", icon: Eye },
+  { title: "Home", url: "/", icon: Home },
+  { title: "Crop Doctor", url: "/dashboard/prediction", icon: Upload },
+  { title: "Visual Leaf Map", url: "/dashboard/explainability", icon: Eye },
+  { title: "Farmer Network", url: "/dashboard/federated", icon: Radio },
+  { title: "Crop Spray Guide", url: "/dashboard/info", icon: BookOpen },
+  { title: "Farm Records", url: "/dashboard/admin", icon: ClipboardList },
 ];
 
 export function AppSidebar() {
@@ -26,7 +29,7 @@ export function AppSidebar() {
     <Sidebar collapsible="icon">
       <SidebarContent>
         <SidebarGroup>
-          <SidebarGroupLabel>Navigation</SidebarGroupLabel>
+          <SidebarGroupLabel>Farm Navigation</SidebarGroupLabel>
           <SidebarGroupContent>
             <SidebarMenu>
               {items.map((item) => (

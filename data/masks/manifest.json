@@ -1,0 +1,38 @@
+{
+  "method": "HSV leaf-background segmentation + non-green lesion thresholding",
+  "mask_fraction": 0.1,
+  "total_images": 1500,
+  "masked_count": 150,
+  "masks": {
+    "Pepper__bell___healthy.jpg": {
+      "mask_file": "data\\masks\\mask_Pepper__bell___healthy.png",
+      "lesion_pixels": 685,
+      "pixel_fraction": 0.013651945153061224,
+      "is_healthy": false
+    },
+    "Potato___Early_blight.jpg": {
+      "mask_file": "data\\masks\\mask_Potato___Early_blight.png",
+      "lesion_pixels": 3670,
+      "pixel_fraction": 0.07314253826530612,
+      "is_healthy": false
+    },
+    "Potato___Late_blight.jpg": {
+      "mask_file": "data\\masks\\mask_Potato___Late_blight.png",
+      "lesion_pixels": 6764,
+      "pixel_fraction": 0.13480548469387754,
+      "is_healthy": false
+    },
+    "Tomato_Early_blight.jpg": {
+      "mask_file": "data\\masks\\mask_Tomato_Early_blight.png",
+      "lesion_pixels": 2951,
+      "pixel_fraction": 0.05881297831632653,
+      "is_healthy": false
+    },
+    "Tomato_healthy.jpg": {
+      "mask_file": "data\\masks\\mask_Tomato_healthy.png",
+      "lesion_pixels": 9185,
+      "pixel_fraction": 0.18305564413265307,
+      "is_healthy": false
+    }
+  }
+}

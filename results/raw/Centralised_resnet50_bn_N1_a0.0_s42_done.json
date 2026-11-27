@@ -1,0 +1,34 @@
+{
+  "run_id": "Centralised_resnet50_bn_N1_a0.0_s42",
+  "method": "Centralised",
+  "model": "resnet50",
+  "norm": "bn",
+  "N": 1,
+  "alpha": 0.0,
+  "seed": 42,
+  "final_accuracy": 0.0,
+  "final_macro_f1": 0.0,
+  "final_loc_acc": 0.0,
+  "final_iou": 0.04463260152088336,
+  "final_ecs": 1.0,
+  "min_per_round": 0.19237647851308187,
+  "total_time_min": 0.19237647851308187,
+  "records": [
+    {
+      "round": 1,
+      "method": "Centralised",
+      "model": "resnet50",
+      "norm": "bn",
+      "N": 1,
+      "alpha": 0.0,
+      "seed": 42,
+      "accuracy": 0.0,
+      "macro_f1": 0.0,
+      "loc_acc": 0.0,
+      "iou": 0.04463260152088336,
+      "ecs": 1.0,
+      "time_sec": 11.542588710784912,
+      "mean_phi": 0.001676109231340206
+    }
+  ]
+}

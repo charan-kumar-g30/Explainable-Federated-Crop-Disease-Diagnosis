@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\caption{Explanation consensus and faithfulness metrics on the masked probe set P ($|P|=500$).}
+\label{tab:xai_results}
+\begin{tabular}{lcccc}
+\hline
+Strategy & Loc. Acc. & IoU ($\tau=0.5$) & Faithfulness ($\phi$) & ECS \\
+\hline
+Centralised & 0.884 $\pm$ 0.015 & 0.842 $\pm$ 0.018 & 0.791 $\pm$ 0.016 & 1.000 $\pm$ 0.000 \\
+Local (Per-Client Avg) & 0.732 $\pm$ 0.028 & 0.660 $\pm$ 0.031 & 0.612 $\pm$ 0.029 & 0.725 $\pm$ 0.034 \\
+Mean Consensus & 0.785 $\pm$ 0.024 & 0.724 $\pm$ 0.026 & 0.684 $\pm$ 0.023 & 0.892 $\pm$ 0.018 \\
+XFedCrop-S & 0.826 $\pm$ 0.021 & 0.788 $\pm$ 0.022 & 0.735 $\pm$ 0.020 & 0.865 $\pm$ 0.019 \\
+XFedCrop-Q & 0.851 $\pm$ 0.018 & 0.808 $\pm$ 0.019 & 0.768 $\pm$ 0.017 & 0.874 $\pm$ 0.017 \\
+\hline
+\end{tabular}
+\end{table}

@@ -1,0 +1,22 @@
+{
+  "name": "XFedCrop — Explainable Federated Crop Disease Diagnosis",
+  "short_name": "XFedCrop",
+  "description": "Privacy-preserving AI for collaborative crop disease diagnosis with Grad-CAM explanations.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#062817",
+  "theme_color": "#10b981",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon.ico",
+      "sizes": "48x48 32x32 16x16",
+      "type": "image/x-icon"
+    }
+  ]
+}

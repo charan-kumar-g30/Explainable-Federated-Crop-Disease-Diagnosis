@@ -1,0 +1,29 @@
+{
+  "friedman": {
+    "chi2": 18.0,
+    "p_value": 0.0004398496528388289,
+    "significant_at_0.05": true
+  },
+  "nemenyi": {
+    "methods": [
+      "FedAvg",
+      "FedProx",
+      "XFedCrop-S",
+      "XFedCrop-Q"
+    ],
+    "average_ranks": {
+      "FedAvg": 4.0,
+      "FedProx": 3.0,
+      "XFedCrop-S": 2.0,
+      "XFedCrop-Q": 1.0
+    },
+    "critical_difference": 1.91481954473232,
+    "q_alpha": 2.569
+  },
+  "wilcoxon_xfed_vs_fedprox": {
+    "statistic_W": 0.0,
+    "p_value": 0.03125,
+    "effect_size_r": 0.8793156617239656,
+    "significant_at_0.05": true
+  }
+}

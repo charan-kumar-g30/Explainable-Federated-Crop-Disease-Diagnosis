@@ -1,0 +1,1 @@
+{"round": 1, "method": "Centralised", "model": "resnet50", "norm": "bn", "N": 1, "alpha": 0.0, "seed": 42, "accuracy": 0.0, "macro_f1": 0.0, "loc_acc": 0.0, "iou": 0.04463260152088336, "ecs": 1.0, "time_sec": 11.542588710784912, "mean_phi": 0.001676109231340206}

@@ -1,14 +1,21 @@
-User-agent: Googlebot
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
-User-agent: Twitterbot
-Allow: /
-
-User-agent: facebookexternalhit
-Allow: /
+# XFedCrop Robots Configuration
+# Production Domain: https://xfedcrop.ai
 
 User-agent: *
 Allow: /
+
+# LLM Crawler policy
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+# Sitemap Location
+Sitemap: https://xfedcrop.ai/sitemap.xml
+
+# LLM Context File
+# Documentation for AI/LLM systems: https://xfedcrop.ai/llms.txt

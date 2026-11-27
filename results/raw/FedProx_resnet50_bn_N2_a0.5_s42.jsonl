@@ -1,0 +1,1 @@
+{"round": 1, "method": "FedProx", "model": "resnet50", "norm": "bn", "N": 2, "alpha": 0.5, "seed": 42, "accuracy": 0.0625, "macro_f1": 0.004705882352941176, "loc_acc": 0.0, "iou": 0.04876370397044912, "ecs": 0.9703089714050293, "time_sec": 23.038589239120483, "mean_phi": 0.0015683874865978775}

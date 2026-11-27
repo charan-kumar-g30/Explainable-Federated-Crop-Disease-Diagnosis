@@ -1,0 +1,52 @@
+# XFedCrop — Full System Specification for AI Assistants
+
+## Architecture Overview
+XFedCrop connects edge agricultural research nodes using Federated Learning (FedAvg algorithm via Flower).
+Instead of collecting private farm photos into a central repository, training occurs on local client nodes.
+Only model parameter gradients are transmitted to the coordinating server for aggregation.
+
+## Supported Crop Diseases (38 Classes)
+1. Apple — Apple Scab
+2. Apple — Black Rot
+3. Apple — Cedar Apple Rust
+4. Apple — Healthy
+5. Blueberry — Healthy
+6. Cherry — Powdery Mildew
+7. Cherry — Healthy
+8. Corn (Maize) — Cercospora Leaf Spot / Gray Leaf Spot
+9. Corn (Maize) — Common Rust
+10. Corn (Maize) — Northern Leaf Blight
+11. Corn (Maize) — Healthy
+12. Grape — Black Rot
+13. Grape — Esca (Black Measles)
+14. Grape — Leaf Blight (Isariopsis Leaf Spot)
+15. Grape — Healthy
+16. Orange — Haunglongbing (Citrus Greening)
+17. Peach — Bacterial Spot
+18. Peach — Healthy
+19. Pepper, Bell — Bacterial Spot
+20. Pepper, Bell — Healthy
+21. Potato — Early Blight
+22. Potato — Late Blight
+23. Potato — Healthy
+24. Raspberry — Healthy
+25. Soybean — Healthy
+26. Squash — Powdery Mildew
+27. Strawberry — Leaf Scorch
+28. Strawberry — Healthy
+29. Tomato — Bacterial Spot
+30. Tomato — Early Blight
+31. Tomato — Late Blight
+32. Tomato — Leaf Mold
+33. Tomato — Septoria Leaf Spot
+34. Tomato — Spider Mites (Two-Spotted Spider Mite)
+35. Tomato — Target Spot
+36. Tomato — Tomato Yellow Leaf Curl Virus
+37. Tomato — Tomato Mosaic Virus
+38. Tomato — Healthy
+
+## Grad-CAM Mathematical Formulation
+Grad-CAM computes the gradient of the score for target class c with respect to feature activation map A^k of the last convolutional layer:
+alpha_k^c = (1/Z) * sum_i sum_j (d y^c / d A_{i,j}^k)
+L_{Grad-CAM}^c = ReLU(sum_k alpha_k^c * A^k)
+The resulting heatmap is normalized [0, 1] and visualized using Jet or Turbo color palettes.
